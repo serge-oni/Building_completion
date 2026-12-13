@@ -1,0 +1,6 @@
+# Racine du conteneur : si le PaaS retire le préfixe /buildingcompletiondemo avant de transmettre la requête,
+# on la renvoie quand même vers le dossier de la démo.
+RewriteEngine On
+RewriteRule ^$ buildingcompletiondemo/ [L]
+RewriteCond %{REQUEST_URI} !^/buildingcompletiondemo(/|$)
+RewriteRule ^(.*)$ buildingcompletiondemo/$1 [L]

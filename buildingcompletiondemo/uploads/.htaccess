@@ -1,0 +1,5 @@
+# Photos envoyées depuis le back-office : aucun script ne doit s exécuter ici
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
+Require all denied
+</FilesMatch>
+Options -Indexes
