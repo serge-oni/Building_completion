@@ -1,3 +1,7 @@
 Dockerfile
 .dockerignore
 *.zip
+.env
+.git
+README.md
+LISEZMOI-DEPLOIEMENT.txt
