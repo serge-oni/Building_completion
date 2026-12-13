@@ -1,5 +1,5 @@
-# Démo Building Completion hébergée sur sapioni.com/buildingcompletiondemo/
-# Ce fichier va DANS le dossier buildingcompletiondemo/ (pas à la racine de sapioni.com).
+# Démo Building Completion hébergée sur hotelons.com/buildingcompletiondemo/
+# Ce fichier va DANS le dossier buildingcompletiondemo/ (pas à la racine de hotelons.com).
 Options -Indexes
 ErrorDocument 404 /buildingcompletiondemo/404.html
 

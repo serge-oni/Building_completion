@@ -1,4 +1,4 @@
-DÉMO BUILDING COMPLETION : sapioni.com/buildingcompletiondemo (PaaS Olympe / panel.ktc-org.com)
+DÉMO BUILDING COMPLETION : hotelons.com/buildingcompletiondemo (PaaS Olympe / panel.ktc-org.com)
 =====================================================================================
 
 Contenu
@@ -8,19 +8,19 @@ Contenu
 
 Déploiement sur le PaaS
   1. Créer une application « Dockerfile » (ou image Docker) à partir de ce dossier, port interne 80.
-  2. Route : domaine sapioni.com, chemin /buildingcompletiondemo (avec ou sans retrait du préfixe, les deux marchent).
+  2. Route : domaine hotelons.com, chemin /buildingcompletiondemo (avec ou sans retrait du préfixe, les deux marchent).
   3. Volumes persistants conseillés :
        /var/www/html/buildingcompletiondemo/data     (base SQLite : statistiques, contacts, comptes admin)
        /var/www/html/buildingcompletiondemo/uploads  (photos du catalogue envoyées depuis le back-office)
      Sans volume, ces données repartent à zéro à chaque redéploiement.
-  4. DNS : sapioni.com doit pointer vers le PaaS (il affiche aujourd'hui la page d'attente LWS).
+  4. DNS : hotelons.com doit pointer vers le PaaS (il affiche aujourd'hui la page d'attente LWS).
 
 Test local : docker build -t bcdemo . && docker run -p 8080:80 bcdemo
   puis http://localhost:8080/buildingcompletiondemo/
 
 Hébergement classique (cPanel/FTP) : déposer seulement le dossier buildingcompletiondemo/ à la racine web.
 
-Back-office : https://sapioni.com/buildingcompletiondemo/admin/
+Back-office : https://hotelons.com/buildingcompletiondemo/admin/
   Code de création du compte (une seule fois) : variable d'environnement BC_SETUP_CODE à définir dans le PaaS
   (sans elle, la création du compte admin est bloquée).
 
