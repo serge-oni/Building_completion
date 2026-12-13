@@ -7,3 +7,4 @@ Démo du nouveau site Building Completion (8 pages, guide de visite en bulles, c
 - Volumes persistants conseillés : `/var/www/html/buildingcompletiondemo/data` et `/var/www/html/buildingcompletiondemo/uploads`.
 
 Détails : `LISEZMOI-DEPLOIEMENT.txt`.
+- Variable d'environnement `BC_SETUP_CODE` : code de création du compte admin (jamais dans Git).

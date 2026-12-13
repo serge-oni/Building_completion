@@ -5,8 +5,8 @@
  * Sur LWS, vous pouvez aussi le déplacer hors de public_html et modifier BC_DATA dans api/_db.php.
  */
 return [
-  // Code à saisir une seule fois pour créer le compte administrateur sur /admin/ (changez-le avant la mise en ligne)
-  'setup_code'      => 'DEMO-B4CE-A190-AF0C',
+  // Code à saisir une seule fois pour créer le compte administrateur sur /admin/ (vide = création de compte bloquée)
+  'setup_code'      => getenv('BC_SETUP_CODE') ?: '',   // défini dans les variables d'environnement du PaaS, jamais dans Git
   'timezone'        => 'Africa/Douala',
   // durées de conservation (loi n° 2024/017 : ne garder que le temps nécessaire)
   'keep_contacts_months' => 24,

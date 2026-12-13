@@ -31,7 +31,7 @@ $ipKey = 'echecs_' . substr(hash('sha256', $_SERVER['REMOTE_ADDR'] ?? ''), 0, 12
 $fails = array_filter(json_decode(bc_get($ipKey) ?? '[]', true) ?: [], fn($t) => $t > time() - 900);
 $err = '';
 if (!$hash && $post && ($_POST['a'] ?? '') === 'setup') {
-  if (!hash_equals((string)$BC['setup_code'], trim($_POST['code'] ?? ''))) $err = "Code d'installation incorrect.";
+  if ((string)$BC['setup_code'] === '' || !hash_equals((string)$BC['setup_code'], trim($_POST['code'] ?? ''))) $err = "Code d'installation incorrect.";
   elseif (mb_strlen($_POST['pass'] ?? '') < 10) $err = 'Le mot de passe doit contenir au moins 10 caractères.';
   elseif (($_POST['pass'] ?? '') !== ($_POST['pass2'] ?? '')) $err = 'Les deux mots de passe ne correspondent pas.';
   else {

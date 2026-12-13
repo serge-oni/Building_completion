@@ -21,7 +21,8 @@ Test local : docker build -t bcdemo . && docker run -p 8080:80 bcdemo
 Hébergement classique (cPanel/FTP) : déposer seulement le dossier buildingcompletiondemo/ à la racine web.
 
 Back-office : https://sapioni.com/buildingcompletiondemo/admin/
-  Code de création du compte (une seule fois) : 'setup_code' dans buildingcompletiondemo/data/config.php.
+  Code de création du compte (une seule fois) : variable d'environnement BC_SETUP_CODE à définir dans le PaaS
+  (sans elle, la création du compte admin est bloquée).
 
 Adapté pour la démo : noindex (balise + en-tête), pas de canonical/sitemap/robots, aucune redirection
 vers buildingcompletion.com, page 404 propre, cookie admin limité à /buildingcompletiondemo/.
